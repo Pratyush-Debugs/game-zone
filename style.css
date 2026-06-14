@@ -1,0 +1,126 @@
+.counter{
+    padding:2rem;
+    margin: 2rem;
+    border: 2px solid ;
+    border-radius: 8px;
+}
+#counterlbl{
+    font-size: 10em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#btncontainer{
+    /* display: inline-block; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: background-color 0.4s,box-shadow 0.4s;
+}
+.button{
+    font-size: 1.5rem;
+    background-color: rgb(128, 156, 248);
+    border-radius: 8px;
+}
+#increasebtn{
+    background-color: rgb(102, 247, 102);
+}
+#decreasebtn{
+    background-color: rgb(253, 92, 92);
+}
+#increasebtn:hover{
+    
+        background-color:green;
+        box-shadow: 0px 2px 4px rgb(121, 119, 119);
+    
+}
+#decreasebtn:hover{
+    
+        background-color: red;
+         box-shadow: 0px 2px 4px rgb(121, 119, 119);
+    
+}    
+#resetbtn:hover{
+    
+        background-color: blue;
+         box-shadow: 0px 2px 4px rgb(121, 119, 119);
+    
+}    
+    
+/* age authentication */
+
+.age_authenticater{
+    padding:2rem;
+    margin: 2rem;
+    border: 2px solid ;
+    border-radius: 8px;
+    font-size: 1.5rem;
+}
+#sub{
+    font-size: 1.3rem;
+    background-color: rgb(128, 156, 248);
+    border-radius: 8px;
+    margin: 1rem;
+    align-items: center;
+}
+
+#sub:hover{
+    
+        background-color: blue;
+         box-shadow: 0px 2px 4px rgb(121, 119, 119);  
+}
+
+/* dice roll */
+.dice_roll{
+    padding:2rem;
+    margin: 2rem;
+    border: 2px solid ;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#roll{
+    font-size: 1.3rem;
+    background-color: rgb(128, 156, 248);
+    border-radius: 8px;
+    margin: 1rem;
+    
+    
+}
+
+#roll:hover{
+    
+        background-color: blue;
+         box-shadow: 0px 2px 4px rgb(121, 119, 119);  
+}
+
+.guess{
+    padding:2rem;
+    margin: 2rem;
+    border: 2px solid ;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#start{
+    font-size: 1.3rem;
+    background-color: rgb(6, 255, 18);
+    border-radius: 8px;
+    margin: 1rem;
+    
+    
+}
+
+#start:hover{
+    
+        background-color: rgb(21, 245, 133);
+         box-shadow: 0px 2px 4px rgb(121, 119, 119);  
+}
